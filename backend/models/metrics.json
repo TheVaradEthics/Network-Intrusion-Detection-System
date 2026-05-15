@@ -1,0 +1,58 @@
+{
+  "roc_auc": 1.0,
+  "confusion_matrix": [
+    [
+      56,
+      0
+    ],
+    [
+      0,
+      24
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 56.0
+    },
+    "1": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 80.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 80.0
+    }
+  },
+  "features": [
+    "duration",
+    "src_bytes",
+    "dst_bytes",
+    "pkts",
+    "mean_pkt_len",
+    "std_pkt_len",
+    "syn_cnt",
+    "rst_cnt",
+    "dns_qps",
+    "unique_dports",
+    "bytes_per_s",
+    "pkts_per_s",
+    "proto",
+    "service"
+  ],
+  "threshold": 0.5,
+  "dataset_rows": 400
+}
